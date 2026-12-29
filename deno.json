@@ -44,7 +44,7 @@
         "@stdext/encoding": "jsr:@stdext/encoding@^0.1.0",
         "@total-typescript/ts-reset": "npm:@total-typescript/ts-reset@^0.6.1",
         "@valibot/valibot": "jsr:@valibot/valibot@^1.0.0",
-        "ws": "npm:ws@8.18.1",
+        "ws": "npm:ws@8.23.4",
         "pinia": "https://esm.sh/pino@^9.6.0",
         "tsyringe": "https://esm.sh/tsyringe@^4.10.0",
         "ranvier-datasource-file": "https://esm.sh/ranvier-datasource-file@^1.0.3",
